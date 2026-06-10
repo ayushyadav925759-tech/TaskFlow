@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-bg text-text font-sans antialiased;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-primary text-white hover:bg-primary-dark transition-colors duration-200;
+  }
+  .btn-secondary {
+    @apply bg-white text-text border border-gray-300 hover:bg-gray-50 transition-colors duration-200;
+  }
+  .btn-danger {
+    @apply bg-danger text-white hover:bg-red-600 transition-colors duration-200;
+  }
+  .btn-ghost {
+    @apply text-text-muted hover:text-text hover:bg-gray-100 transition-colors duration-200;
+  }
+  
+  .card {
+    @apply bg-card shadow-sm rounded-xl p-4 md:p-6;
+  }
+
+  .input-field {
+    @apply block w-full rounded-md border-gray-300 shadow-sm focus:border-primary focus:ring-primary sm:text-sm;
+  }
+}
